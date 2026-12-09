@@ -1,5 +1,234 @@
 [
   {
+    "id": "17-jazz-swing-deck-the-halls",
+    "num": "17",
+    "tipo": "jazz",
+    "titulo": "Coordinación en swing · «Deck the Halls»",
+    "fecha": "2026-12-10",
+    "descripcion": "Día jazz de 15 minutos: 3' de escalera de coordinación con shells en blancas (ejercicio A), 4' de cifrado con dos dominantes secundarias, A7 y D7 (ejercicio B) y 7' de «Deck the Halls» en swing.",
+    "teclado": [
+      {
+        "acorde": "Cmaj7",
+        "compases": "casi todo",
+        "mi": [
+          "C3",
+          "E3"
+        ],
+        "md": [
+          "C4",
+          "D4",
+          "E4",
+          "F4",
+          "G4"
+        ],
+        "dedos_mi": [
+          5,
+          3
+        ],
+        "dedos_md": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "nota": "Shell 1-3 (Do y Mi). Derecha en posición de Do: la canción empieza con el 5 en Sol."
+      },
+      {
+        "acorde": "Dm7 → G7",
+        "compases": "3, 7 y 15",
+        "mi": [
+          "G2",
+          "D3",
+          "F3"
+        ],
+        "md": [],
+        "dedos_mi": [
+          5,
+          5,
+          3
+        ],
+        "dedos_md": [],
+        "nota": "Dm7: Re-Fa (5-3). G7: Sol-Fa (5-1). El Fa se queda; solo baja el meñique de Re a Sol."
+      },
+      {
+        "acorde": "D7 → G7",
+        "compases": "11–12",
+        "mi": [
+          "D3",
+          "F#3"
+        ],
+        "md": [
+          "E4",
+          "F#4",
+          "G4",
+          "A4",
+          "B4",
+          "C5"
+        ],
+        "dedos_mi": [
+          5,
+          3
+        ],
+        "dedos_md": [
+          1,
+          2,
+          1,
+          2,
+          3,
+          4
+        ],
+        "nota": "Izquierda: Re-Fa♯ (5-3), y el Fa♯ baja a Fa en G7. Derecha: el pulgar pasa por debajo hasta Sol, como en la escala."
+      },
+      {
+        "acorde": "A7 (nuevo)",
+        "compases": "ejercicio B",
+        "mi": [
+          "A2",
+          "G3"
+        ],
+        "md": [],
+        "dedos_mi": [
+          5,
+          1
+        ],
+        "dedos_md": [],
+        "nota": "Shell 1-7: La-Sol. Después va a Dm7 (Re-Fa): el La sube a Re y el Sol baja a Fa."
+      }
+    ],
+    "teoria": "sesiones/17-jazz-swing-deck-the-halls/teoria.md",
+    "pdf": [
+      "sesiones/17-jazz-swing-deck-the-halls/swing-deck-the-halls.pdf"
+    ],
+    "midi": [
+      "sesiones/17-jazz-swing-deck-the-halls/cancion-deck-the-halls-swing.midi",
+      "sesiones/17-jazz-swing-deck-the-halls/ejercicio-A-escalera-coordinacion.midi"
+    ],
+    "audio": []
+  },
+  {
+    "id": "16-clasico-noche-de-paz",
+    "num": "16",
+    "tipo": "clásico",
+    "titulo": "Noche de paz · el compás de 6/8",
+    "fecha": "2026-12-09",
+    "descripcion": "Día clásico de 15 minutos: 3' del acompañamiento en 6/8 con la izquierda (ejercicio A), 4' de lectura con el ritmo nuevo de corchea con puntillo y semicorchea (ejercicio B) y 7' de «Noche de paz» con las dos manos.",
+    "teclado": [
+      {
+        "acorde": "Izquierda: Do · Sol7 · Fa",
+        "compases": "todo",
+        "mi": [
+          "B2",
+          "C3",
+          "F3",
+          "G3",
+          "A3"
+        ],
+        "md": [],
+        "dedos_mi": [
+          5,
+          5,
+          1,
+          1,
+          1
+        ],
+        "dedos_md": [],
+        "nota": "Do: Do-Sol (5-1). Sol7: Si-Fa (5-1). Fa: Do-La (5-1). El meñique solo baja de Do a Si; el pulgar se mueve entre Fa, Sol y La."
+      },
+      {
+        "acorde": "Inicio: «Noche de paz»",
+        "compases": "1–2, 6 y 8",
+        "mi": [
+          "C3",
+          "G3"
+        ],
+        "md": [
+          "E4",
+          "G4",
+          "A4"
+        ],
+        "dedos_mi": [
+          5,
+          1
+        ],
+        "dedos_md": [
+          1,
+          3,
+          4
+        ],
+        "nota": "Derecha con el pulgar en Mi: Sol (3), La (4), Sol (3) y baja a Mi (1)."
+      },
+      {
+        "acorde": "Subida: compases 3–5",
+        "compases": "3–5 y 7",
+        "mi": [
+          "B2",
+          "F3"
+        ],
+        "md": [
+          "G4",
+          "A4",
+          "B4",
+          "C5",
+          "D5"
+        ],
+        "dedos_mi": [
+          5,
+          1
+        ],
+        "dedos_md": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "nota": "Posición de Sol: Re con el 5, Si con el 3, Do con el 4. Sube la mano durante el Mi largo del compás 2."
+      },
+      {
+        "acorde": "Final: compases 9–11",
+        "compases": "9–11",
+        "mi": [
+          "B2",
+          "C3",
+          "F3",
+          "G3"
+        ],
+        "md": [
+          "B4",
+          "C5",
+          "D5",
+          "E5",
+          "F5"
+        ],
+        "dedos_mi": [
+          5,
+          5,
+          1,
+          1
+        ],
+        "dedos_md": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "nota": "La nota más aguda (Fa5) con el 5. En el compás 11 la mano baja: Do5 (5), Sol (3), Mi (1)."
+      }
+    ],
+    "teoria": "sesiones/16-clasico-noche-de-paz/teoria.md",
+    "pdf": [
+      "sesiones/16-clasico-noche-de-paz/noche-de-paz.pdf"
+    ],
+    "midi": [
+      "sesiones/16-clasico-noche-de-paz/ejercicio-A-acompanamiento-6-8.midi",
+      "sesiones/16-clasico-noche-de-paz/ejercicio-B-lectura-6-8.midi",
+      "sesiones/16-clasico-noche-de-paz/pieza-noche-de-paz.midi"
+    ],
+    "audio": []
+  },
+  {
     "id": "15-jazz-boogie-jingle-bells",
     "num": "15",
     "tipo": "jazz",

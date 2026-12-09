@@ -88,3 +88,15 @@ Material de cada sesión en `sesiones/NN-tipo-tema/`.
 - Salió: todo, lento pero coordinado: la independencia de manos funciona.
 - Atasco: ninguno; falta velocidad.
 - Próxima sesión: clásico. En jazz, mantener el boogie y ganar soltura y tempo antes de añadir algo nuevo.
+
+## 2026-11-21 · clásico · 15 min
+- Trabajado: escala de Sol con la izquierda (A), lectura con saltos en 3/4 (B) y Minueto en Sol, compases 1–16 (pieza).
+- Salió: todo.
+- Atasco: ninguno destacable.
+- Próxima sesión: jazz. En clásico, una pieza nueva de Navidad en un compás nuevo (6/8).
+
+## 2026-11-22 · jazz · 15 min
+- Trabajado: boogie con cambios y D7 (A), blues en Fa con boogie (B) y «Jingle Bells» con boogie (canción).
+- Salió: la izquierda sola y la melodía sola.
+- Atasco: la sincronización de la izquierda con la derecha en la canción.
+- Próxima sesión: clásico. En jazz, dejar el boogie y trabajar la coordinación por pasos: primero a la vez, luego entre medias, luego swing.

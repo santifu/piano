@@ -1,0 +1,12 @@
+{
+  "titulo": "Noche de paz · el compás de 6/8",
+  "tipo": "clásico",
+  "fecha": "2026-12-09",
+  "descripcion": "Día clásico de 15 minutos: 3' del acompañamiento en 6/8 con la izquierda (ejercicio A), 4' de lectura con el ritmo nuevo de corchea con puntillo y semicorchea (ejercicio B) y 7' de «Noche de paz» con las dos manos.",
+  "teclado": [
+    { "acorde": "Izquierda: Do · Sol7 · Fa", "compases": "todo", "mi": ["B2", "C3", "F3", "G3", "A3"], "md": [], "dedos_mi": [5, 5, 1, 1, 1], "dedos_md": [], "nota": "Do: Do-Sol (5-1). Sol7: Si-Fa (5-1). Fa: Do-La (5-1). El meñique solo baja de Do a Si; el pulgar se mueve entre Fa, Sol y La." },
+    { "acorde": "Inicio: «Noche de paz»", "compases": "1–2, 6 y 8", "mi": ["C3", "G3"], "md": ["E4", "G4", "A4"], "dedos_mi": [5, 1], "dedos_md": [1, 3, 4], "nota": "Derecha con el pulgar en Mi: Sol (3), La (4), Sol (3) y baja a Mi (1)." },
+    { "acorde": "Subida: compases 3–5", "compases": "3–5 y 7", "mi": ["B2", "F3"], "md": ["G4", "A4", "B4", "C5", "D5"], "dedos_mi": [5, 1], "dedos_md": [1, 2, 3, 4, 5], "nota": "Posición de Sol: Re con el 5, Si con el 3, Do con el 4. Sube la mano durante el Mi largo del compás 2." },
+    { "acorde": "Final: compases 9–11", "compases": "9–11", "mi": ["B2", "C3", "F3", "G3"], "md": ["B4", "C5", "D5", "E5", "F5"], "dedos_mi": [5, 5, 1, 1], "dedos_md": [1, 2, 3, 4, 5], "nota": "La nota más aguda (Fa5) con el 5. En el compás 11 la mano baja: Do5 (5), Sol (3), Mi (1)." }
+  ]
+}
