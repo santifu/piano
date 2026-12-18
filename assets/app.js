@@ -263,12 +263,19 @@ function grado(nota) {
   const [, letra, , oct] = nota.match(/^([A-G])(b|#)?(-?\d)$/);
   return Number(oct) * 7 + LETRAS.indexOf(letra);
 }
-const yDe = (g) => 62 - (g - 30) * 4;
+// Pentagrama doble como en la partitura: la derecha en clave de sol, la izquierda en clave de fa.
+const yDe = (g, mano = "md") => mano === "md" ? 62 - (g - 30) * 4 : 100 - (g - 26) * 4;
+function adicionales(g, mano) {
+  const out = [], arriba = mano === "md" ? 40 : 28, abajo = mano === "md" ? 28 : 16;
+  for (let x = arriba; x <= g; x += 2) out.push(x);
+  for (let x = abajo; x >= g; x -= 2) out.push(x);
+  return out;
+}
 
 function svgPentagrama(pasos) {
   const X0 = 44, COL = 30;
   let notas = "", lineas = "", dedos = "", etiq = "", zonas = "";
-  let minY = 14, maxY = 122;
+  let minY = 14, maxY = 140;
   const filasArriba = [], filasAbajo = [];
   pasos.forEach((p, c) => {
     const x = X0 + c * COL + COL / 2;
@@ -277,14 +284,11 @@ function svgPentagrama(pasos) {
       .map((o) => ({ ...o, g: grado(o.n) })).sort((a, b) => a.g - b.g);
     let prev = null, desplazada = false;
     todas.forEach((o) => {
-      desplazada = prev !== null && o.g - prev === 1 && !desplazada;
-      prev = o.g;
-      const nx = x + (desplazada ? 9 : 0), y = yDe(o.g);
-      const ledger = [];
-      if (o.g >= 40) for (let g = 40; g <= o.g; g += 2) ledger.push(g);
-      if (o.g <= 16) for (let g = 16; g >= o.g; g -= 2) ledger.push(g);
-      if (o.g === 28) ledger.push(28);
-      ledger.forEach((g) => lineas += `<line x1="${nx - 9}" x2="${nx + 9}" y1="${yDe(g)}" y2="${yDe(g)}" class="pl"/>`);
+      desplazada = prev !== null && prev.mano === o.mano && o.g - prev.g === 1 && !desplazada;
+      prev = o;
+      const nx = x + (desplazada ? 9 : 0), y = yDe(o.g, o.mano);
+      adicionales(o.g, o.mano).forEach((g) =>
+        lineas += `<line x1="${nx - 9}" x2="${nx + 9}" y1="${yDe(g, o.mano)}" y2="${yDe(g, o.mano)}" class="pl"/>`);
       const alt = o.n.match(/^[A-G](b|#)?/)[1];
       if (alt) notas += `<text x="${x - 12}" y="${y + 4}" class="alt">${alt === "#" ? "♯" : "♭"}</text>`;
       notas += `<ellipse cx="${nx}" cy="${y}" rx="5.4" ry="4" transform="rotate(-20 ${nx} ${y})" fill="var(--${o.mano})"/>`;
@@ -292,8 +296,8 @@ function svgPentagrama(pasos) {
     });
     const md = todas.filter((o) => o.mano === "md" && o.dedo).reverse();
     const mi = todas.filter((o) => o.mano === "mi" && o.dedo).reverse();
-    filasArriba.push({ x, lista: md, tope: Math.min(22, ...md.map((o) => yDe(o.g) - 10)) });
-    filasAbajo.push({ x, lista: mi, base: Math.max(124, ...mi.map((o) => yDe(o.g) + 16)) });
+    filasArriba.push({ x, lista: md, tope: Math.min(22, ...md.map((o) => yDe(o.g, 'md') - 10)) });
+    filasAbajo.push({ x, lista: mi, base: Math.max(148, ...mi.map((o) => yDe(o.g, 'mi') + 16)) });
     zonas += `<rect x="${x - COL / 2}" width="${COL}" class="zona" data-paso="${c}"/>`;
   });
   filasArriba.forEach(({ x, lista, tope }) => lista.forEach((o, i) => {
@@ -309,9 +313,10 @@ function svgPentagrama(pasos) {
   if (conEt) { pasos.forEach((p, c) => { if (p.et) etiq += `<text x="${X0 + c * COL + COL / 2}" y="${yEt}" class="pet">${esc(p.et)}</text>`; }); minY = yEt - 12; }
   const W = X0 + pasos.length * COL + 8;
   let pent = "";
-  for (const g of [30, 32, 34, 36, 38, 18, 20, 22, 24, 26]) pent += `<line x1="0" x2="${W}" y1="${yDe(g)}" y2="${yDe(g)}" class="pl"/>`;
-  pent += `<line x1="0.5" x2="0.5" y1="${yDe(38)}" y2="${yDe(18)}" class="pl"/><line x1="${W - 0.5}" x2="${W - 0.5}" y1="${yDe(38)}" y2="${yDe(18)}" class="pl"/>`;
-  pent += `<text x="5" y="${yDe(30) + 6}" class="clave sol">𝄞</text><text x="5" y="${yDe(24) + 9}" class="clave fa">𝄢</text>`;
+  for (const g of [30, 32, 34, 36, 38]) pent += `<line x1="0" x2="${W}" y1="${yDe(g)}" y2="${yDe(g)}" class="pl"/>`;
+  for (const g of [18, 20, 22, 24, 26]) pent += `<line x1="0" x2="${W}" y1="${yDe(g, "mi")}" y2="${yDe(g, "mi")}" class="pl"/>`;
+  for (const x of [0.5, W - 0.5]) pent += `<line x1="${x}" x2="${x}" y1="${yDe(38)}" y2="${yDe(18, "mi")}" class="pl"/>`;
+  pent += `<text x="5" y="${yDe(30) + 6}" class="clave sol">𝄞</text><text x="5" y="${yDe(24, "mi") + 9}" class="clave fa">𝄢</text>`;
   zonas = zonas.replace(/<rect /g, `<rect y="${minY}" height="${maxY - minY}" `);
   return `<svg class="pentagrama" viewBox="0 ${minY} ${W} ${maxY - minY}" width="${W * 1.15}" role="img" aria-label="Las mismas notas en el pentagrama">
     ${zonas}${pent}${lineas}${notas}${dedos}${etiq}</svg>`;
