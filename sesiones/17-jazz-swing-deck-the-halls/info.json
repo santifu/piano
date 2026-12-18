@@ -4,9 +4,300 @@
   "fecha": "2026-12-10",
   "descripcion": "Día jazz de 15 minutos: 3' de escalera de coordinación con shells en blancas (ejercicio A), 4' de cifrado con dos dominantes secundarias, A7 y D7 (ejercicio B) y 7' de «Deck the Halls» en swing.",
   "teclado": [
-    { "acorde": "Cmaj7", "compases": "casi todo", "mi": ["C3", "E3"], "md": ["C4", "D4", "E4", "F4", "G4"], "dedos_mi": [5, 3], "dedos_md": [1, 2, 3, 4, 5], "nota": "Shell 1-3 (Do y Mi). Derecha en posición de Do: la canción empieza con el 5 en Sol." },
-    { "acorde": "Dm7 → G7", "compases": "3, 7 y 15", "mi": ["G2", "D3", "F3"], "md": [], "dedos_mi": [5, 5, 3], "dedos_md": [], "nota": "Dm7: Re-Fa (5-3). G7: Sol-Fa (5-1). El Fa se queda; solo baja el meñique de Re a Sol." },
-    { "acorde": "D7 → G7", "compases": "11–12", "mi": ["D3", "F#3"], "md": ["E4", "F#4", "G4", "A4", "B4", "C5"], "dedos_mi": [5, 3], "dedos_md": [1, 2, 1, 2, 3, 4], "nota": "Izquierda: Re-Fa♯ (5-3), y el Fa♯ baja a Fa en G7. Derecha: el pulgar pasa por debajo hasta Sol, como en la escala." },
-    { "acorde": "A7 (nuevo)", "compases": "ejercicio B", "mi": ["A2", "G3"], "md": [], "dedos_mi": [5, 1], "dedos_md": [], "nota": "Shell 1-7: La-Sol. Después va a Dm7 (Re-Fa): el La sube a Re y el Sol baja a Fa." }
+    {
+      "acorde": "Cmaj7",
+      "compases": "casi todo",
+      "mi": [
+        "C3",
+        "E3"
+      ],
+      "md": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "dedos_mi": [
+        5,
+        3
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "Shell 1-3 (Do y Mi). Derecha en posición de Do: la canción empieza con el 5 en Sol.",
+      "pasos": [
+        {
+          "et": "Cmaj7",
+          "mi": [
+            "C3",
+            "E3"
+          ],
+          "dedos_mi": [
+            5,
+            3
+          ],
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "mi": [
+            "C3",
+            "E3"
+          ],
+          "dedos_mi": [
+            5,
+            3
+          ],
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "D4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "Dm7 → G7",
+      "compases": "3, 7 y 15",
+      "mi": [
+        "G2",
+        "D3",
+        "F3"
+      ],
+      "md": [],
+      "dedos_mi": [
+        5,
+        5,
+        3
+      ],
+      "dedos_md": [],
+      "nota": "Dm7: Re-Fa (5-3). G7: Sol-Fa (5-1). El Fa se queda; solo baja el meñique de Re a Sol.",
+      "pasos": [
+        {
+          "et": "Dm7",
+          "mi": [
+            "D3",
+            "F3"
+          ],
+          "dedos_mi": [
+            5,
+            3
+          ]
+        },
+        {
+          "et": "G7",
+          "mi": [
+            "G2",
+            "F3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "D7 → G7",
+      "compases": "11–12",
+      "mi": [
+        "D3",
+        "F#3"
+      ],
+      "md": [
+        "E4",
+        "F#4",
+        "G4",
+        "A4",
+        "B4",
+        "C5"
+      ],
+      "dedos_mi": [
+        5,
+        3
+      ],
+      "dedos_md": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        4
+      ],
+      "nota": "Izquierda: Re-Fa♯ (5-3), y el Fa♯ baja a Fa en G7. Derecha: el pulgar pasa por debajo hasta Sol, como en la escala.",
+      "pasos": [
+        {
+          "et": "D7",
+          "mi": [
+            "D3",
+            "F#3"
+          ],
+          "dedos_mi": [
+            5,
+            3
+          ],
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "F#4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "mi": [
+            "D3",
+            "F#3"
+          ],
+          "dedos_mi": [
+            5,
+            3
+          ],
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "C5"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "et": "G7",
+          "mi": [
+            "G2",
+            "F3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "mi": [
+            "G2",
+            "F3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "A7 (nuevo)",
+      "compases": "ejercicio B",
+      "mi": [
+        "A2",
+        "G3"
+      ],
+      "md": [],
+      "dedos_mi": [
+        5,
+        1
+      ],
+      "dedos_md": [],
+      "nota": "Shell 1-7: La-Sol. Después va a Dm7 (Re-Fa): el La sube a Re y el Sol baja a Fa.",
+      "pasos": [
+        {
+          "et": "A7",
+          "mi": [
+            "A2",
+            "G3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ]
+        },
+        {
+          "et": "Dm7",
+          "mi": [
+            "D3",
+            "F3"
+          ],
+          "dedos_mi": [
+            5,
+            3
+          ]
+        }
+      ]
+    }
   ]
 }

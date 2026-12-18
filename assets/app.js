@@ -92,7 +92,7 @@ function vistaSesion(id) {
         ${s.midi.length ? seccion("escuchar", "Escuchar", "", `<div id="midis"></div>`) : ""}
         ${s.teclado?.length ? seccion("teclado", "Posición en el teclado",
             `<span class="leyenda"><i class="mi"></i>Izquierda <i class="md"></i>Derecha</span>`,
-            s.teclado.map((a) => htmlAcorde(a, rango(s.teclado))).join("")) : ""}
+            s.teclado.map((a, i) => htmlAcorde(a, rango(s.teclado), s.tipo, i)).join("")) : ""}
         ${s.audio.map((a, i) => seccion(`audio-${i}`, nombre(a), "",
             `<audio controls preload="none" src="${encodeURI(a)}" style="width:100%"></audio>`)).join("")}
         ${s.pdf.map((p, i) => seccion(i ? `partitura-${i}` : "partitura", nombre(p),
@@ -137,6 +137,7 @@ function vistaSesion(id) {
   app.querySelectorAll(".partitura").forEach((c, i) =>
     c.addEventListener("click", () => abrirVisor(s.pdf[i]))
   );
+  if (s.teclado?.length) activarPasos(app, s);
   const midis = document.getElementById("midis");
   s.midi.forEach((m) => midis.appendChild(crearReproductor(m)));
   s.pdf.forEach((p, i) => pintarPdf(p, document.getElementById(`pdf-${i}`)));
@@ -245,13 +246,106 @@ function svgTeclado(mi, md, [desde, hasta], dedosMi = [], dedosMd = []) {
     ${blancas}${negras}${etiquetas}</svg>`;
 }
 
-function htmlAcorde(a, r) {
+function pasosDe(a, tipo) {
+  if (a.pasos?.length) return a.pasos;
+  const mi = a.mi || [], md = a.md || [], dmi = a.dedos_mi || [], dmd = a.dedos_md || [];
+  const jazz = tipo === "jazz";
+  const bloque = (notas, dedos, mano) => notas.length && jazz && notas.length <= 3
+    ? [{ [mano]: notas, [`dedos_${mano}`]: dedos }]
+    : notas.map((n, i) => ({ [mano]: [n], [`dedos_${mano}`]: [dedos[i]] }));
+  const bmi = bloque(mi, dmi, "mi"), bmd = bloque(md, dmd, "md");
+  if (bmi.length === 1 && bmd.length === 1) return [{ ...bmi[0], ...bmd[0] }];
+  return [...bmi, ...bmd];
+}
+
+const LETRAS = "CDEFGAB";
+function grado(nota) {
+  const [, letra, , oct] = nota.match(/^([A-G])(b|#)?(-?\d)$/);
+  return Number(oct) * 7 + LETRAS.indexOf(letra);
+}
+const yDe = (g) => 62 - (g - 30) * 4;
+
+function svgPentagrama(pasos) {
+  const X0 = 44, COL = 30;
+  let notas = "", lineas = "", dedos = "", etiq = "", zonas = "";
+  let minY = 14, maxY = 122;
+  const filasArriba = [], filasAbajo = [];
+  pasos.forEach((p, c) => {
+    const x = X0 + c * COL + COL / 2;
+    const todas = [...(p.mi || []).map((n, i) => ({ n, mano: "mi", dedo: (p.dedos_mi || [])[i] })),
+                   ...(p.md || []).map((n, i) => ({ n, mano: "md", dedo: (p.dedos_md || [])[i] }))]
+      .map((o) => ({ ...o, g: grado(o.n) })).sort((a, b) => a.g - b.g);
+    let prev = null, desplazada = false;
+    todas.forEach((o) => {
+      desplazada = prev !== null && o.g - prev === 1 && !desplazada;
+      prev = o.g;
+      const nx = x + (desplazada ? 9 : 0), y = yDe(o.g);
+      const ledger = [];
+      if (o.g >= 40) for (let g = 40; g <= o.g; g += 2) ledger.push(g);
+      if (o.g <= 16) for (let g = 16; g >= o.g; g -= 2) ledger.push(g);
+      if (o.g === 28) ledger.push(28);
+      ledger.forEach((g) => lineas += `<line x1="${nx - 9}" x2="${nx + 9}" y1="${yDe(g)}" y2="${yDe(g)}" class="pl"/>`);
+      const alt = o.n.match(/^[A-G](b|#)?/)[1];
+      if (alt) notas += `<text x="${x - 12}" y="${y + 4}" class="alt">${alt === "#" ? "♯" : "♭"}</text>`;
+      notas += `<ellipse cx="${nx}" cy="${y}" rx="5.4" ry="4" transform="rotate(-20 ${nx} ${y})" fill="var(--${o.mano})"/>`;
+      minY = Math.min(minY, y - 8); maxY = Math.max(maxY, y + 8);
+    });
+    const md = todas.filter((o) => o.mano === "md" && o.dedo).reverse();
+    const mi = todas.filter((o) => o.mano === "mi" && o.dedo).reverse();
+    filasArriba.push({ x, lista: md, tope: Math.min(22, ...md.map((o) => yDe(o.g) - 10)) });
+    filasAbajo.push({ x, lista: mi, base: Math.max(124, ...mi.map((o) => yDe(o.g) + 16)) });
+    zonas += `<rect x="${x - COL / 2}" width="${COL}" class="zona" data-paso="${c}"/>`;
+  });
+  filasArriba.forEach(({ x, lista, tope }) => lista.forEach((o, i) => {
+    const y = tope - (lista.length - 1 - i) * 10;
+    dedos += `<text x="${x}" y="${y}" class="dd md">${o.dedo}</text>`; minY = Math.min(minY, y - 10);
+  }));
+  filasAbajo.forEach(({ x, lista, base }) => lista.forEach((o, i) => {
+    const y = base + i * 10;
+    dedos += `<text x="${x}" y="${y}" class="dd mi">${o.dedo}</text>`; maxY = Math.max(maxY, y + 4);
+  }));
+  const conEt = pasos.some((p) => p.et);
+  const yEt = minY - 4;
+  if (conEt) { pasos.forEach((p, c) => { if (p.et) etiq += `<text x="${X0 + c * COL + COL / 2}" y="${yEt}" class="pet">${esc(p.et)}</text>`; }); minY = yEt - 12; }
+  const W = X0 + pasos.length * COL + 8;
+  let pent = "";
+  for (const g of [30, 32, 34, 36, 38, 18, 20, 22, 24, 26]) pent += `<line x1="0" x2="${W}" y1="${yDe(g)}" y2="${yDe(g)}" class="pl"/>`;
+  pent += `<line x1="0.5" x2="0.5" y1="${yDe(38)}" y2="${yDe(18)}" class="pl"/><line x1="${W - 0.5}" x2="${W - 0.5}" y1="${yDe(38)}" y2="${yDe(18)}" class="pl"/>`;
+  pent += `<text x="5" y="${yDe(30) + 6}" class="clave sol">𝄞</text><text x="5" y="${yDe(24) + 9}" class="clave fa">𝄢</text>`;
+  zonas = zonas.replace(/<rect /g, `<rect y="${minY}" height="${maxY - minY}" `);
+  return `<svg class="pentagrama" viewBox="0 ${minY} ${W} ${maxY - minY}" width="${W * 1.15}" role="img" aria-label="Las mismas notas en el pentagrama">
+    ${zonas}${pent}${lineas}${notas}${dedos}${etiq}</svg>`;
+}
+
+function htmlAcorde(a, r, tipo, idx) {
+  const pasos = pasosDe(a, tipo);
+  const ayuda = pasos.length > 1 ? `<p class="acorde-ayuda">Toca una columna del pentagrama para ver solo esas teclas.</p>` : "";
   return `
-    <div class="acorde">
+    <div class="acorde" data-acorde="${idx}">
       <p class="acorde-cab"><strong>${esc(a.acorde)}</strong>${a.compases ? ` <span>${/^\d/.test(a.compases) ? "compases " : ""}${esc(a.compases)}</span>` : ""}</p>
-      ${svgTeclado(a.mi || [], a.md || [], r, a.dedos_mi, a.dedos_md)}
+      <div class="acorde-figuras">
+        ${svgPentagrama(pasos)}
+        <div class="acorde-teclado">${svgTeclado(a.mi || [], a.md || [], r, a.dedos_mi, a.dedos_md)}</div>
+      </div>
+      ${ayuda}
       ${a.nota ? `<p class="acorde-nota">${esc(a.nota)}</p>` : ""}
     </div>`;
+}
+
+function activarPasos(app, s) {
+  app.querySelectorAll("[data-acorde]").forEach((div) => {
+    const a = s.teclado[Number(div.dataset.acorde)];
+    const pasos = pasosDe(a, s.tipo), r = rango(s.teclado);
+    const caja = div.querySelector(".acorde-teclado");
+    let activo = -1;
+    div.querySelectorAll(".zona").forEach((z) => z.addEventListener("click", () => {
+      const c = Number(z.dataset.paso);
+      activo = activo === c || pasos.length < 2 ? -1 : c;
+      div.querySelectorAll(".zona").forEach((o) => o.classList.toggle("activa", Number(o.dataset.paso) === activo));
+      const p = activo < 0 ? a : pasos[activo];
+      caja.innerHTML = svgTeclado(p.mi || [], p.md || [], r, p.dedos_mi, p.dedos_md);
+    }));
+  });
 }
 
 function listaOculta() {

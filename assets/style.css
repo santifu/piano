@@ -234,3 +234,20 @@ body.con-visor { overflow: hidden; }
 .visor-paginas canvas + canvas { margin-top: 8px; }
 .visor.ajuste-pagina .visor-paginas canvas { width: auto; max-width: 100%; max-height: calc(100vh - 60px); margin-left: auto; margin-right: auto; }
 @media (max-width: 600px) { .visor-barra span { display: none; } }
+
+.acorde-figuras { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+.acorde-teclado { flex: 1 1 280px; min-width: 0; }
+.pentagrama { flex: 0 1 auto; max-width: 100%; height: auto; }
+.pentagrama .pl { stroke: var(--text-2); stroke-width: 0.8; }
+.pentagrama .clave { fill: var(--text-2); font-family: "Bravura", "Apple Symbols", "Noto Music", "Segoe UI Symbol", serif; }
+.pentagrama .clave.sol { font-size: 40px; }
+.pentagrama .clave.fa { font-size: 30px; }
+.pentagrama .alt { font: 13px var(--sans); fill: var(--text); text-anchor: middle; }
+.pentagrama .dd { font: 600 10px var(--sans); text-anchor: middle; }
+.pentagrama .dd.mi { fill: var(--mi); }
+.pentagrama .dd.md { fill: var(--md); }
+.pentagrama .pet { font: 500 10px var(--sans); fill: var(--text-2); text-anchor: middle; }
+.pentagrama .zona { fill: transparent; cursor: pointer; }
+.pentagrama .zona:hover { fill: color-mix(in srgb, var(--text) 5%, transparent); }
+.pentagrama .zona.activa { fill: color-mix(in srgb, var(--md) 14%, transparent); }
+.acorde-ayuda { margin: 4px 0 0; font-size: 12px; color: var(--text-3); }
