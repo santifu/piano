@@ -4,9 +4,400 @@
   "fecha": "2026-11-15",
   "descripcion": "Día clásico de 15 minutos: 3' de escala de Sol mayor con paso del pulgar (ejercicio A), 4' de lectura con corcheas en 3/4 (ejercicio B) y 7' de los primeros 8 compases del famoso Minueto en Sol.",
   "teclado": [
-    { "acorde": "Escala de Sol mayor", "compases": "ejercicio A", "mi": [], "md": ["G4", "A4", "B4", "C5", "D5", "E5", "F#5", "G5"], "dedos_mi": [], "dedos_md": [1, 2, 3, 1, 2, 3, 4, 5], "nota": "El pulgar pasa por debajo del 3 para llegar a Do. Fa siempre sostenido." },
-    { "acorde": "Minueto, compases 1–2", "compases": "1–2", "mi": ["G3"], "md": ["G4", "A4", "B4", "C5", "D5"], "dedos_mi": [5], "dedos_md": [1, 2, 3, 4, 5], "nota": "Posición de Sol: empieza con el 5 en Re y baja al pulgar en Sol." },
-    { "acorde": "Minueto, compases 3–4", "compases": "3–4", "mi": ["B3", "C4"], "md": ["C5", "D5", "E5", "F#5", "G5"], "dedos_mi": [3, 2], "dedos_md": [1, 2, 3, 4, 5], "nota": "La mano sube: pulgar en Do5 y 5 en Sol5. Luego salta una octava abajo, al pulgar en Sol4." },
-    { "acorde": "Minueto, compases 7–8", "compases": "7–8", "mi": ["D3", "D4"], "md": ["F#4", "G4", "A4", "B4"], "dedos_mi": [5, 1], "dedos_md": [2, 1, 2, 3], "nota": "Fa♯ con el 2 y el pulgar pasa por debajo a Sol. La izquierda baja una octava, de Re4 a Re3." }
+    {
+      "acorde": "Escala de Sol mayor",
+      "compases": "ejercicio A",
+      "mi": [],
+      "md": [
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "F#5",
+        "G5"
+      ],
+      "dedos_mi": [],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "El pulgar pasa por debajo del 3 para llegar a Do. Fa siempre sostenido.",
+      "pasos": [
+        {
+          "et": "sube",
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "C5"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "D5"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "E5"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "F#5"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "md": [
+            "G5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "Minueto, compases 1–2",
+      "compases": "1–2",
+      "mi": [
+        "G3"
+      ],
+      "md": [
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5"
+      ],
+      "dedos_mi": [
+        5
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "Posición de Sol: empieza con el 5 en Re y baja al pulgar en Sol.",
+      "pasos": [
+        {
+          "et": "c. 1",
+          "mi": [
+            "G3"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "D5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "C5"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "et": "c. 2",
+          "mi": [
+            "B3"
+          ],
+          "dedos_mi": [
+            3
+          ],
+          "md": [
+            "D5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "Minueto, compases 3–4",
+      "compases": "3–4",
+      "mi": [
+        "B3",
+        "C4"
+      ],
+      "md": [
+        "C5",
+        "D5",
+        "E5",
+        "F#5",
+        "G5"
+      ],
+      "dedos_mi": [
+        3,
+        2
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "La mano sube: pulgar en Do5 y 5 en Sol5. Luego salta una octava abajo, al pulgar en Sol4.",
+      "pasos": [
+        {
+          "et": "c. 3",
+          "mi": [
+            "C4"
+          ],
+          "dedos_mi": [
+            2
+          ],
+          "md": [
+            "E5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "md": [
+            "C5"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "D5"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "E5"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "F#5"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "et": "c. 4",
+          "mi": [
+            "B3"
+          ],
+          "dedos_mi": [
+            3
+          ],
+          "md": [
+            "G5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "Minueto, compases 7–8",
+      "compases": "7–8",
+      "mi": [
+        "D3",
+        "D4"
+      ],
+      "md": [
+        "F#4",
+        "G4",
+        "A4",
+        "B4"
+      ],
+      "dedos_mi": [
+        5,
+        1
+      ],
+      "dedos_md": [
+        2,
+        1,
+        2,
+        3
+      ],
+      "nota": "Fa♯ con el 2 y el pulgar pasa por debajo a Sol. La izquierda baja una octava, de Re4 a Re3.",
+      "pasos": [
+        {
+          "et": "c. 7",
+          "mi": [
+            "D4"
+          ],
+          "dedos_mi": [
+            1
+          ],
+          "md": [
+            "F#4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "et": "c. 8",
+          "mi": [
+            "D3"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -4,8 +4,311 @@
   "fecha": "2026-11-16",
   "descripcion": "Día jazz de 15 minutos: 3' del patrón de boogie en la izquierda (ejercicio A), 4' de blues en Do con boogie y riff (ejercicio B) y 7' de «When the Saints» con boogie, a tempo vivo.",
   "teclado": [
-    { "acorde": "C · boogie", "compases": "todos los ejercicios", "mi": ["C3", "G3", "A3"], "md": ["C4", "Eb4", "E4", "G4"], "dedos_mi": [5, 2, 1], "dedos_md": [1, 2, 3, 5], "nota": "Izquierda: Do fijo con el 5; Sol (2) y La (1) alternan. Derecha: el riff con nota azul (Mi♭ → Mi)." },
-    { "acorde": "F · boogie", "compases": "blues y canción", "mi": ["F2", "C3", "D3"], "md": ["F4", "Ab4", "A4", "C5"], "dedos_mi": [5, 2, 1], "dedos_md": [1, 2, 3, 5], "nota": "Misma forma de mano, desde Fa2." },
-    { "acorde": "G · boogie", "compases": "blues y canción", "mi": ["G2", "D3", "E3"], "md": ["G4", "Bb4", "B4", "D5"], "dedos_mi": [5, 2, 1], "dedos_md": [1, 2, 3, 5], "nota": "Misma forma de mano, desde Sol2." }
+    {
+      "acorde": "C · boogie",
+      "compases": "todos los ejercicios",
+      "mi": [
+        "C3",
+        "G3",
+        "A3"
+      ],
+      "md": [
+        "C4",
+        "Eb4",
+        "E4",
+        "G4"
+      ],
+      "dedos_mi": [
+        5,
+        2,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "nota": "Izquierda: Do fijo con el 5; Sol (2) y La (1) alternan. Derecha: el riff con nota azul (Mi♭ → Mi).",
+      "pasos": [
+        {
+          "et": "C",
+          "mi": [
+            "C3",
+            "G3"
+          ],
+          "dedos_mi": [
+            5,
+            2
+          ],
+          "md": [
+            "C4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "mi": [
+            "C3",
+            "A3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "Eb4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "mi": [
+            "C3",
+            "G3"
+          ],
+          "dedos_mi": [
+            5,
+            2
+          ],
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "mi": [
+            "C3",
+            "A3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "F · boogie",
+      "compases": "blues y canción",
+      "mi": [
+        "F2",
+        "C3",
+        "D3"
+      ],
+      "md": [
+        "F4",
+        "Ab4",
+        "A4",
+        "C5"
+      ],
+      "dedos_mi": [
+        5,
+        2,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "nota": "Misma forma de mano, desde Fa2.",
+      "pasos": [
+        {
+          "et": "F",
+          "mi": [
+            "F2",
+            "C3"
+          ],
+          "dedos_mi": [
+            5,
+            2
+          ],
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "mi": [
+            "F2",
+            "D3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "Ab4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "mi": [
+            "F2",
+            "C3"
+          ],
+          "dedos_mi": [
+            5,
+            2
+          ],
+          "md": [
+            "C5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "mi": [
+            "F2",
+            "D3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "G · boogie",
+      "compases": "blues y canción",
+      "mi": [
+        "G2",
+        "D3",
+        "E3"
+      ],
+      "md": [
+        "G4",
+        "Bb4",
+        "B4",
+        "D5"
+      ],
+      "dedos_mi": [
+        5,
+        2,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "nota": "Misma forma de mano, desde Sol2.",
+      "pasos": [
+        {
+          "et": "G",
+          "mi": [
+            "G2",
+            "D3"
+          ],
+          "dedos_mi": [
+            5,
+            2
+          ],
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "mi": [
+            "G2",
+            "E3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "Bb4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "mi": [
+            "G2",
+            "D3"
+          ],
+          "dedos_mi": [
+            5,
+            2
+          ],
+          "md": [
+            "D5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "mi": [
+            "G2",
+            "E3"
+          ],
+          "dedos_mi": [
+            5,
+            1
+          ],
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        }
+      ]
+    }
   ]
 }

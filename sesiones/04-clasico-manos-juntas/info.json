@@ -4,8 +4,324 @@
   "fecha": "2026-10-20",
   "descripcion": "Día clásico de 15 minutos: 3' de cinco dedos con las manos juntas en movimiento contrario (ejercicio A), 4' de lectura en posición de Sol (ejercicio B) y 7' de «Paseo en Do», la primera pieza a dos manos.",
   "teclado": [
-    { "acorde": "Movimiento contrario", "compases": "ejercicio A", "mi": ["C3", "D3", "E3", "F3", "G3"], "md": ["C4", "D4", "E4", "F4", "G4"], "dedos_mi": [5, 4, 3, 2, 1], "dedos_md": [1, 2, 3, 4, 5], "nota": "Los pulgares empiezan juntos (Sol3 y Do4) y las manos se abren: el mismo dedo a la vez en las dos." },
-    { "acorde": "Posición de Sol", "compases": "ejercicio B", "mi": ["G2", "D3"], "md": ["G4", "A4", "B4", "C5", "D5"], "dedos_mi": [5, 1], "dedos_md": [1, 2, 3, 4, 5], "nota": "Derecha: pulgar en Sol4. Izquierda: solo Sol2 (5) y Re3 (1)." },
-    { "acorde": "Paseo en Do", "compases": "pieza", "mi": ["C3", "G3"], "md": ["C4", "D4", "E4", "F4", "G4"], "dedos_mi": [5, 1], "dedos_md": [1, 2, 3, 4, 5], "nota": "Derecha en posición de Do. Izquierda: Do3 con el 5 y Sol3 con el 1, en redondas." }
+    {
+      "acorde": "Movimiento contrario",
+      "compases": "ejercicio A",
+      "mi": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3"
+      ],
+      "md": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "dedos_mi": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "Los pulgares empiezan juntos (Sol3 y Do4) y las manos se abren: el mismo dedo a la vez en las dos.",
+      "pasos": [
+        {
+          "et": "c. 1",
+          "mi": [
+            "G3"
+          ],
+          "dedos_mi": [
+            1
+          ],
+          "md": [
+            "C4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "mi": [
+            "F3"
+          ],
+          "dedos_mi": [
+            2
+          ],
+          "md": [
+            "D4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "mi": [
+            "E3"
+          ],
+          "dedos_mi": [
+            3
+          ],
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "mi": [
+            "D3"
+          ],
+          "dedos_mi": [
+            4
+          ],
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "mi": [
+            "C3"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "Posición de Sol",
+      "compases": "ejercicio B",
+      "mi": [
+        "G2",
+        "D3"
+      ],
+      "md": [
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5"
+      ],
+      "dedos_mi": [
+        5,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "Derecha: pulgar en Sol4. Izquierda: solo Sol2 (5) y Re3 (1).",
+      "pasos": [
+        {
+          "et": "c. 1",
+          "mi": [
+            "G2"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "A4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "C5"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "et": "c. 2",
+          "mi": [
+            "G2"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "B4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "D5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "md": [
+            "C5"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "et": "c. 3",
+          "mi": [
+            "D3"
+          ],
+          "dedos_mi": [
+            1
+          ],
+          "md": [
+            "D5"
+          ],
+          "dedos_md": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "Paseo en Do",
+      "compases": "pieza",
+      "mi": [
+        "C3",
+        "G3"
+      ],
+      "md": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "dedos_mi": [
+        5,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "Derecha en posición de Do. Izquierda: Do3 con el 5 y Sol3 con el 1, en redondas.",
+      "pasos": [
+        {
+          "et": "c. 1",
+          "mi": [
+            "C3"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "C4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "et": "c. 2",
+          "mi": [
+            "G3"
+          ],
+          "dedos_mi": [
+            1
+          ],
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "md": [
+            "D4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        }
+      ]
+    }
   ]
 }

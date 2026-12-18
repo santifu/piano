@@ -1024,7 +1024,74 @@
           1
         ],
         "dedos_md": [],
-        "nota": "Subiendo, el 3 cruza por encima del pulgar (de Re a Mi). Fa♯ con el 2."
+        "nota": "Subiendo, el 3 cruza por encima del pulgar (de Re a Mi). Fa♯ con el 2.",
+        "pasos": [
+          {
+            "et": "sube",
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ]
+          },
+          {
+            "mi": [
+              "A2"
+            ],
+            "dedos_mi": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "B2"
+            ],
+            "dedos_mi": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "E3"
+            ],
+            "dedos_mi": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "F#3"
+            ],
+            "dedos_mi": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ]
+          }
+        ]
       },
       {
         "acorde": "Minueto, compases 15–16",
@@ -1049,7 +1116,71 @@
           3,
           4
         ],
-        "nota": "Los compases nuevos: La (3), Si (4), La (3), Sol (2) y Fa♯ con el pulgar; termina en Sol con el 2."
+        "nota": "Los compases nuevos: La (3), Si (4), La (3), Sol (2) y Fa♯ con el pulgar; termina en Sol con el 2.",
+        "pasos": [
+          {
+            "et": "c. 15",
+            "mi": [
+              "D4"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "F#4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "et": "c. 16",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          }
+        ]
       },
       {
         "acorde": "Minueto, compases 3–4",
@@ -1076,7 +1207,87 @@
           4,
           5
         ],
-        "nota": "El salto que ya conoces: pulgar en Do5 y luego una octava abajo, a Sol4."
+        "nota": "El salto que ya conoces: pulgar en Do5 y luego una octava abajo, a Sol4.",
+        "pasos": [
+          {
+            "et": "c. 3",
+            "mi": [
+              "C4"
+            ],
+            "dedos_mi": [
+              2
+            ],
+            "md": [
+              "E5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E5"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F#5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "et": "c. 4",
+            "mi": [
+              "B3"
+            ],
+            "dedos_mi": [
+              3
+            ],
+            "md": [
+              "G5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/14-clasico-minueto-en-sol-completo/teoria.md",
@@ -1123,7 +1334,82 @@
           3,
           5
         ],
-        "nota": "Izquierda: Do fijo con el 5; Sol (2) y La (1) alternan. Derecha: el riff con nota azul (Mi♭ → Mi)."
+        "nota": "Izquierda: Do fijo con el 5; Sol (2) y La (1) alternan. Derecha: el riff con nota azul (Mi♭ → Mi).",
+        "pasos": [
+          {
+            "et": "C",
+            "mi": [
+              "C3",
+              "G3"
+            ],
+            "dedos_mi": [
+              5,
+              2
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "C3",
+              "A3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "Eb4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "C3",
+              "G3"
+            ],
+            "dedos_mi": [
+              5,
+              2
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "mi": [
+              "C3",
+              "A3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       },
       {
         "acorde": "F · boogie",
@@ -1150,7 +1436,82 @@
           3,
           5
         ],
-        "nota": "Misma forma de mano, desde Fa2."
+        "nota": "Misma forma de mano, desde Fa2.",
+        "pasos": [
+          {
+            "et": "F",
+            "mi": [
+              "F2",
+              "C3"
+            ],
+            "dedos_mi": [
+              5,
+              2
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "F2",
+              "D3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "Ab4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "F2",
+              "C3"
+            ],
+            "dedos_mi": [
+              5,
+              2
+            ],
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "mi": [
+              "F2",
+              "D3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       },
       {
         "acorde": "G · boogie",
@@ -1177,7 +1538,82 @@
           3,
           5
         ],
-        "nota": "Misma forma de mano, desde Sol2."
+        "nota": "Misma forma de mano, desde Sol2.",
+        "pasos": [
+          {
+            "et": "G",
+            "mi": [
+              "G2",
+              "D3"
+            ],
+            "dedos_mi": [
+              5,
+              2
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "G2",
+              "E3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "Bb4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "G2",
+              "D3"
+            ],
+            "dedos_mi": [
+              5,
+              2
+            ],
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "mi": [
+              "G2",
+              "E3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/13-jazz-boogie-y-saints/teoria.md",
@@ -1224,7 +1660,74 @@
           4,
           5
         ],
-        "nota": "El pulgar pasa por debajo del 3 para llegar a Do. Fa siempre sostenido."
+        "nota": "El pulgar pasa por debajo del 3 para llegar a Do. Fa siempre sostenido.",
+        "pasos": [
+          {
+            "et": "sube",
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E5"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F#5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "G5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          }
+        ]
       },
       {
         "acorde": "Minueto, compases 1–2",
@@ -1249,7 +1752,87 @@
           4,
           5
         ],
-        "nota": "Posición de Sol: empieza con el 5 en Re y baja al pulgar en Sol."
+        "nota": "Posición de Sol: empieza con el 5 en Re y baja al pulgar en Sol.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "et": "c. 2",
+            "mi": [
+              "B3"
+            ],
+            "dedos_mi": [
+              3
+            ],
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          }
+        ]
       },
       {
         "acorde": "Minueto, compases 3–4",
@@ -1276,7 +1859,87 @@
           4,
           5
         ],
-        "nota": "La mano sube: pulgar en Do5 y 5 en Sol5. Luego salta una octava abajo, al pulgar en Sol4."
+        "nota": "La mano sube: pulgar en Do5 y 5 en Sol5. Luego salta una octava abajo, al pulgar en Sol4.",
+        "pasos": [
+          {
+            "et": "c. 3",
+            "mi": [
+              "C4"
+            ],
+            "dedos_mi": [
+              2
+            ],
+            "md": [
+              "E5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E5"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F#5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "et": "c. 4",
+            "mi": [
+              "B3"
+            ],
+            "dedos_mi": [
+              3
+            ],
+            "md": [
+              "G5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          }
+        ]
       },
       {
         "acorde": "Minueto, compases 7–8",
@@ -1301,7 +1964,71 @@
           2,
           3
         ],
-        "nota": "Fa♯ con el 2 y el pulgar pasa por debajo a Sol. La izquierda baja una octava, de Re4 a Re3."
+        "nota": "Fa♯ con el 2 y el pulgar pasa por debajo a Sol. La izquierda baja una octava, de Re4 a Re3.",
+        "pasos": [
+          {
+            "et": "c. 7",
+            "mi": [
+              "D4"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "F#4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "et": "c. 8",
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/12-clasico-minueto-en-sol/teoria.md",
@@ -1340,7 +2067,43 @@
           1,
           4
         ],
-        "nota": "Tu acorde de la sesión 7, completo: La en el bajo, Sol (7ª) y Do (3ª) arriba."
+        "nota": "Tu acorde de la sesión 7, completo: La en el bajo, Sol (7ª) y Do (3ª) arriba.",
+        "pasos": [
+          {
+            "et": "Cmaj7",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "E4",
+              "B4"
+            ],
+            "dedos_md": [
+              1,
+              5
+            ]
+          },
+          {
+            "et": "Am7",
+            "mi": [
+              "A2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "G4",
+              "C5"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          }
+        ]
       },
       {
         "acorde": "C",
@@ -1367,7 +2130,61 @@
           4,
           5
         ],
-        "nota": "Izquierda: shell 1-3. Derecha: la melodía entera cabe en la posición de Do."
+        "nota": "Izquierda: shell 1-3. Derecha: la melodía entera cabe en la posición de Do.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "C3",
+              "E3"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ]
+          },
+          {
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "et": "c. 2",
+            "mi": [
+              "C3",
+              "E3"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          }
+        ]
       },
       {
         "acorde": "G7",
@@ -1386,7 +2203,51 @@
         "dedos_md": [
           2
         ],
-        "nota": "Izquierda: shell 1-7. Final de frase: la melodía se queda en Re."
+        "nota": "Izquierda: shell 1-7. Final de frase: la melodía se queda en Re.",
+        "pasos": [
+          {
+            "et": "C",
+            "mi": [
+              "C3",
+              "E3"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "et": "G7",
+            "mi": [
+              "G2",
+              "F3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          }
+        ]
       },
       {
         "acorde": "C7 → F",
@@ -1405,7 +2266,51 @@
         "dedos_md": [
           1
         ],
-        "nota": "C7 (Do y Si♭) empuja hacia F; en F la izquierda baja a Fa2 y La2 (5 y 3)."
+        "nota": "C7 (Do y Si♭) empuja hacia F; en F la izquierda baja a Fa2 y La2 (5 y 3).",
+        "pasos": [
+          {
+            "et": "C7",
+            "mi": [
+              "C3",
+              "Bb3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "et": "F",
+            "mi": [
+              "F2",
+              "A2"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/11-jazz-turnaround-y-saints/teoria.md",
@@ -1451,7 +2356,126 @@
           4,
           5
         ],
-        "nota": "Derecha en posición de Do; empieza con el 3 en Mi. Izquierda: Do (5) y Sol (1), en redondas."
+        "nota": "Derecha en posición de Do; empieza con el 3 en Mi. Izquierda: Do (5) y Sol (1), en redondas.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "et": "c. 2",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "et": "c. 3",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       },
       {
         "acorde": "Movimiento contrario",
@@ -1484,7 +2508,80 @@
           4,
           5
         ],
-        "nota": "Pulgares en Sol3 y Do4, con el ritmo de negra con puntillo y corchea."
+        "nota": "Pulgares en Sol3 y Do4, con el ritmo de negra con puntillo y corchea.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "F3"
+            ],
+            "dedos_mi": [
+              2
+            ],
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "E3"
+            ],
+            "dedos_mi": [
+              3
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              4
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/10-clasico-himno-de-la-alegria/teoria.md",
@@ -1529,7 +2626,58 @@
           3,
           5
         ],
-        "nota": "Izquierda: shell 1-7. Derecha: Fa, La♭ → La (nota azul), Do."
+        "nota": "Izquierda: shell 1-7. Derecha: Fa, La♭ → La (nota azul), Do.",
+        "pasos": [
+          {
+            "et": "F7",
+            "mi": [
+              "F2",
+              "Eb3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "Ab4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       },
       {
         "acorde": "Bb7",
@@ -1554,7 +2702,58 @@
           3,
           5
         ],
-        "nota": "Izquierda: shell 1-3; el Mi♭ de F7 baja medio tono a Re. Derecha: el mismo riff desde Si♭."
+        "nota": "Izquierda: shell 1-3; el Mi♭ de F7 baja medio tono a Re. Derecha: el mismo riff desde Si♭.",
+        "pasos": [
+          {
+            "et": "B♭7",
+            "mi": [
+              "Bb2",
+              "D3"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ],
+            "md": [
+              "Bb3"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "Db4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       },
       {
         "acorde": "C7",
@@ -1579,7 +2778,58 @@
           3,
           5
         ],
-        "nota": "Izquierda: shell 1-3. Derecha: el riff desde Do central."
+        "nota": "Izquierda: shell 1-3. Derecha: el riff desde Do central.",
+        "pasos": [
+          {
+            "et": "C7",
+            "mi": [
+              "C3",
+              "E3"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "Eb4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/09-jazz-blues-en-fa-riff/teoria.md",
@@ -1631,7 +2881,95 @@
           4,
           5
         ],
-        "nota": "Pulgares en Sol3 y Do4; acento en el primer pulso de cada compás."
+        "nota": "Pulgares en Sol3 y Do4; acento en el primer pulso de cada compás.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "F3"
+            ],
+            "dedos_mi": [
+              2
+            ],
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "E3"
+            ],
+            "dedos_mi": [
+              3
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "et": "c. 2",
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              4
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              4
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          }
+        ]
       },
       {
         "acorde": "Minueto en Do",
@@ -1660,7 +2998,119 @@
           4,
           5
         ],
-        "nota": "Derecha en posición de Do, empieza con el 3 en Mi. Izquierda: Do (5), Fa (2) y Sol (1), una nota por compás."
+        "nota": "Derecha en posición de Do, empieza con el 3 en Mi. Izquierda: Do (5), Fa (2) y Sol (1), una nota por compás.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "et": "c. 2",
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "et": "c. 3",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "et": "c. 13",
+            "mi": [
+              "F3"
+            ],
+            "dedos_mi": [
+              2
+            ],
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/08-clasico-minueto-en-do/teoria.md",
@@ -1701,7 +3151,43 @@
           1,
           5
         ],
-        "nota": "Izquierda: shell 1-3 (Re y Fa; en el ejercicio A, solo Re). Derecha: guide tones Fa (3ª) y Do (7ª)."
+        "nota": "Izquierda: shell 1-3 (Re y Fa; en el ejercicio A, solo Re). Derecha: guide tones Fa (3ª) y Do (7ª).",
+        "pasos": [
+          {
+            "et": "ej. A",
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "F4",
+              "C5"
+            ],
+            "dedos_md": [
+              1,
+              5
+            ]
+          },
+          {
+            "et": "ej. C",
+            "mi": [
+              "D3",
+              "F3"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          }
+        ]
       },
       {
         "acorde": "G7",
@@ -1722,7 +3208,43 @@
           1,
           4
         ],
-        "nota": "Izquierda: shell 1-7 (Sol y Fa). Derecha: el Do baja a Si y el Fa se queda."
+        "nota": "Izquierda: shell 1-7 (Sol y Fa). Derecha: el Do baja a Si y el Fa se queda.",
+        "pasos": [
+          {
+            "et": "ej. A",
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "F4",
+              "B4"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          },
+          {
+            "et": "ej. C",
+            "mi": [
+              "G2",
+              "F3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          }
+        ]
       },
       {
         "acorde": "Cmaj7",
@@ -1743,7 +3265,43 @@
           1,
           5
         ],
-        "nota": "Izquierda: shell 1-3 (Do y Mi). Derecha: el Fa baja a Mi y el Si se queda."
+        "nota": "Izquierda: shell 1-3 (Do y Mi). Derecha: el Fa baja a Mi y el Si se queda.",
+        "pasos": [
+          {
+            "et": "ej. A",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "E4",
+              "B4"
+            ],
+            "dedos_md": [
+              1,
+              5
+            ]
+          },
+          {
+            "et": "ej. C",
+            "mi": [
+              "C3",
+              "E3"
+            ],
+            "dedos_mi": [
+              5,
+              3
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/07-jazz-ii-v-i-en-do/teoria.md",
@@ -1778,7 +3336,83 @@
         ],
         "dedos_mi": [],
         "dedos_md": [],
-        "nota": "Izquierda: Do3 (2º espacio) y Fa3 (4ª línea, clave de Fa). Derecha: Do central, Sol4 (2ª línea, clave de Sol) y Do5 (3er espacio)."
+        "nota": "Izquierda: Do3 (2º espacio) y Fa3 (4ª línea, clave de Fa). Derecha: Do central, Sol4 (2ª línea, clave de Sol) y Do5 (3er espacio).",
+        "pasos": [
+          {
+            "et": "Sol",
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "et": "Fa",
+            "mi": [
+              "F3"
+            ],
+            "dedos_mi": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "E3"
+            ],
+            "dedos_mi": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ]
+          }
+        ]
       },
       {
         "acorde": "Contrario en Sol",
@@ -1811,7 +3445,80 @@
           4,
           5
         ],
-        "nota": "Pulgares en Re3 y Sol4; las manos se abren a la vez con el mismo dedo."
+        "nota": "Pulgares en Re3 y Sol4; las manos se abren a la vez con el mismo dedo.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              2
+            ],
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "B2"
+            ],
+            "dedos_mi": [
+              3
+            ],
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "A2"
+            ],
+            "dedos_mi": [
+              4
+            ],
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          }
+        ]
       },
       {
         "acorde": "Paseo en Do",
@@ -1838,7 +3545,79 @@
           4,
           5
         ],
-        "nota": "Derecha en posición de Do. Izquierda: solo Do3 (5) y Sol3 (1), en redondas."
+        "nota": "Derecha en posición de Do. Izquierda: solo Do3 (5) y Sol3 (1), en redondas.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "et": "c. 2",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/06-clasico-notas-guia/teoria.md",
@@ -1878,7 +3657,26 @@
         "dedos_md": [
           1
         ],
-        "nota": "Izquierda: Do (5) y Si♭ (1). Derecha: la 3ª, Mi."
+        "nota": "Izquierda: Do (5) y Si♭ (1). Derecha: la 3ª, Mi.",
+        "pasos": [
+          {
+            "et": "C7",
+            "mi": [
+              "C3",
+              "Bb3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          }
+        ]
       },
       {
         "acorde": "F7",
@@ -1897,7 +3695,26 @@
         "dedos_md": [
           4
         ],
-        "nota": "Izquierda: Fa (5) y Mi♭ (1), la misma forma que en C7. Derecha: la 3ª, La."
+        "nota": "Izquierda: Fa (5) y Mi♭ (1), la misma forma que en C7. Derecha: la 3ª, La.",
+        "pasos": [
+          {
+            "et": "F7",
+            "mi": [
+              "F2",
+              "Eb3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          }
+        ]
       },
       {
         "acorde": "G7",
@@ -1916,7 +3733,26 @@
         "dedos_md": [
           4
         ],
-        "nota": "Izquierda: Sol (5) y Fa (1). Derecha: la 3ª, Si."
+        "nota": "Izquierda: Sol (5) y Fa (1). Derecha: la 3ª, Si.",
+        "pasos": [
+          {
+            "et": "G7",
+            "mi": [
+              "G2",
+              "F3"
+            ],
+            "dedos_mi": [
+              5,
+              1
+            ],
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/05-jazz-shells-izquierda/teoria.md",
@@ -1968,7 +3804,80 @@
           4,
           5
         ],
-        "nota": "Los pulgares empiezan juntos (Sol3 y Do4) y las manos se abren: el mismo dedo a la vez en las dos."
+        "nota": "Los pulgares empiezan juntos (Sol3 y Do4) y las manos se abren: el mismo dedo a la vez en las dos.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "mi": [
+              "F3"
+            ],
+            "dedos_mi": [
+              2
+            ],
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "E3"
+            ],
+            "dedos_mi": [
+              3
+            ],
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              4
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          }
+        ]
       },
       {
         "acorde": "Posición de Sol",
@@ -1995,7 +3904,94 @@
           4,
           5
         ],
-        "nota": "Derecha: pulgar en Sol4. Izquierda: solo Sol2 (5) y Re3 (1)."
+        "nota": "Derecha: pulgar en Sol4. Izquierda: solo Sol2 (5) y Re3 (1).",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "et": "c. 2",
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "et": "c. 3",
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          }
+        ]
       },
       {
         "acorde": "Paseo en Do",
@@ -2022,7 +4018,79 @@
           4,
           5
         ],
-        "nota": "Derecha en posición de Do. Izquierda: Do3 con el 5 y Sol3 con el 1, en redondas."
+        "nota": "Derecha en posición de Do. Izquierda: Do3 con el 5 y Sol3 con el 1, en redondas.",
+        "pasos": [
+          {
+            "et": "c. 1",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "et": "c. 2",
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ],
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/04-clasico-manos-juntas/teoria.md",
@@ -2061,7 +4129,26 @@
           1,
           4
         ],
-        "nota": "3ª (Mi) con el pulgar y 7ª (Si♭) con el 4."
+        "nota": "3ª (Mi) con el pulgar y 7ª (Si♭) con el 4.",
+        "pasos": [
+          {
+            "et": "C7",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "E4",
+              "Bb4"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          }
+        ]
       },
       {
         "acorde": "F7",
@@ -2080,7 +4167,26 @@
           1,
           4
         ],
-        "nota": "Misma forma de mano, medio tono más abajo: 7ª (Mi♭) con el pulgar y 3ª (La) con el 4."
+        "nota": "Misma forma de mano, medio tono más abajo: 7ª (Mi♭) con el pulgar y 3ª (La) con el 4.",
+        "pasos": [
+          {
+            "et": "F7",
+            "mi": [
+              "F2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "Eb4",
+              "A4"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          }
+        ]
       },
       {
         "acorde": "G7",
@@ -2099,7 +4205,26 @@
           1,
           4
         ],
-        "nota": "Desde C7, medio tono más arriba: 7ª (Fa) con el pulgar y 3ª (Si) con el 4."
+        "nota": "Desde C7, medio tono más arriba: 7ª (Fa) con el pulgar y 3ª (Si) con el 4.",
+        "pasos": [
+          {
+            "et": "G7",
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "F4",
+              "B4"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          }
+        ]
       }
     ],
     "teoria": "sesiones/03-jazz-blues-en-negras/teoria.md",
@@ -2151,6 +4276,90 @@
           3,
           4,
           5
+        ],
+        "pasos": [
+          {
+            "et": "derecha",
+            "md": [
+              "C4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "D4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "E4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "F4"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "et": "izquierda",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ]
+          },
+          {
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "E3"
+            ],
+            "dedos_mi": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "F3"
+            ],
+            "dedos_mi": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "G3"
+            ],
+            "dedos_mi": [
+              1
+            ]
+          }
         ]
       },
       {
@@ -2184,6 +4393,90 @@
           3,
           4,
           5
+        ],
+        "pasos": [
+          {
+            "et": "derecha",
+            "md": [
+              "G4"
+            ],
+            "dedos_md": [
+              1
+            ]
+          },
+          {
+            "md": [
+              "A4"
+            ],
+            "dedos_md": [
+              2
+            ]
+          },
+          {
+            "md": [
+              "B4"
+            ],
+            "dedos_md": [
+              3
+            ]
+          },
+          {
+            "md": [
+              "C5"
+            ],
+            "dedos_md": [
+              4
+            ]
+          },
+          {
+            "md": [
+              "D5"
+            ],
+            "dedos_md": [
+              5
+            ]
+          },
+          {
+            "et": "izquierda",
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ]
+          },
+          {
+            "mi": [
+              "A2"
+            ],
+            "dedos_mi": [
+              4
+            ]
+          },
+          {
+            "mi": [
+              "B2"
+            ],
+            "dedos_mi": [
+              3
+            ]
+          },
+          {
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              2
+            ]
+          },
+          {
+            "mi": [
+              "D3"
+            ],
+            "dedos_mi": [
+              1
+            ]
+          }
         ]
       }
     ],
@@ -2222,6 +4515,25 @@
         "dedos_md": [
           1,
           4
+        ],
+        "pasos": [
+          {
+            "et": "C7",
+            "mi": [
+              "C3"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "E4",
+              "Bb4"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          }
         ]
       },
       {
@@ -2241,6 +4553,25 @@
         "dedos_md": [
           1,
           4
+        ],
+        "pasos": [
+          {
+            "et": "F7",
+            "mi": [
+              "F2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "Eb4",
+              "A4"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          }
         ]
       },
       {
@@ -2260,6 +4591,25 @@
         "dedos_md": [
           1,
           4
+        ],
+        "pasos": [
+          {
+            "et": "G7",
+            "mi": [
+              "G2"
+            ],
+            "dedos_mi": [
+              5
+            ],
+            "md": [
+              "F4",
+              "B4"
+            ],
+            "dedos_md": [
+              1,
+              4
+            ]
+          }
         ]
       }
     ],

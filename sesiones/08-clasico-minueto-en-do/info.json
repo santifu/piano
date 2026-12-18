@@ -4,7 +4,267 @@
   "fecha": "2026-10-26",
   "descripcion": "Día clásico de 15 minutos: 3' de movimiento contrario en 3/4 acentuando el primer pulso (ejercicio A), 4' de lectura en 3/4 (ejercicio B) y 7' del «Minueto en Do», una pieza original de 16 compases a dos manos.",
   "teclado": [
-    { "acorde": "Movimiento contrario", "compases": "ejercicio A", "mi": ["C3", "D3", "E3", "F3", "G3"], "md": ["C4", "D4", "E4", "F4", "G4"], "dedos_mi": [5, 4, 3, 2, 1], "dedos_md": [1, 2, 3, 4, 5], "nota": "Pulgares en Sol3 y Do4; acento en el primer pulso de cada compás." },
-    { "acorde": "Minueto en Do", "compases": "pieza", "mi": ["C3", "F3", "G3"], "md": ["C4", "D4", "E4", "F4", "G4"], "dedos_mi": [5, 2, 1], "dedos_md": [1, 2, 3, 4, 5], "nota": "Derecha en posición de Do, empieza con el 3 en Mi. Izquierda: Do (5), Fa (2) y Sol (1), una nota por compás." }
+    {
+      "acorde": "Movimiento contrario",
+      "compases": "ejercicio A",
+      "mi": [
+        "C3",
+        "D3",
+        "E3",
+        "F3",
+        "G3"
+      ],
+      "md": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "dedos_mi": [
+        5,
+        4,
+        3,
+        2,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "Pulgares en Sol3 y Do4; acento en el primer pulso de cada compás.",
+      "pasos": [
+        {
+          "et": "c. 1",
+          "mi": [
+            "G3"
+          ],
+          "dedos_mi": [
+            1
+          ],
+          "md": [
+            "C4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "mi": [
+            "F3"
+          ],
+          "dedos_mi": [
+            2
+          ],
+          "md": [
+            "D4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "mi": [
+            "E3"
+          ],
+          "dedos_mi": [
+            3
+          ],
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "et": "c. 2",
+          "mi": [
+            "D3"
+          ],
+          "dedos_mi": [
+            4
+          ],
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "mi": [
+            "C3"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "mi": [
+            "D3"
+          ],
+          "dedos_mi": [
+            4
+          ],
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "acorde": "Minueto en Do",
+      "compases": "pieza",
+      "mi": [
+        "C3",
+        "F3",
+        "G3"
+      ],
+      "md": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "dedos_mi": [
+        5,
+        2,
+        1
+      ],
+      "dedos_md": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nota": "Derecha en posición de Do, empieza con el 3 en Mi. Izquierda: Do (5), Fa (2) y Sol (1), una nota por compás.",
+      "pasos": [
+        {
+          "et": "c. 1",
+          "mi": [
+            "C3"
+          ],
+          "dedos_mi": [
+            5
+          ],
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "C4"
+          ],
+          "dedos_md": [
+            1
+          ]
+        },
+        {
+          "md": [
+            "D4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "et": "c. 2",
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "G4"
+          ],
+          "dedos_md": [
+            5
+          ]
+        },
+        {
+          "et": "c. 3",
+          "mi": [
+            "G3"
+          ],
+          "dedos_mi": [
+            1
+          ],
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        },
+        {
+          "md": [
+            "D4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "et": "c. 13",
+          "mi": [
+            "F3"
+          ],
+          "dedos_mi": [
+            2
+          ],
+          "md": [
+            "D4"
+          ],
+          "dedos_md": [
+            2
+          ]
+        },
+        {
+          "md": [
+            "F4"
+          ],
+          "dedos_md": [
+            4
+          ]
+        },
+        {
+          "md": [
+            "E4"
+          ],
+          "dedos_md": [
+            3
+          ]
+        }
+      ]
+    }
   ]
 }
